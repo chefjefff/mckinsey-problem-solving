@@ -39,6 +39,3 @@ Please credit **Conn, McLean, and Wiley** explicitly — not just this repo. The
 - **Philip Tetlock** — *Superforecasting*, referenced in Steps 4-5
 - **Jesse Vincent / [obra/superpowers](https://github.com/obra/superpowers)** — the Claude Code skills framework pattern that this repo follows
 
-## Companion resource
-
-For the full operating system (adds `/work-plan` and `/mochary-method` alongside `/problem-solving`): **[github.com/chefjefff/mckinsey-mochary](https://github.com/chefjefff/mckinsey-mochary)**.

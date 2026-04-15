@@ -129,7 +129,7 @@ Done. Next Claude Code session, `/problem-solving` is available.
 
 **Works with:** Claude Code, Cursor (paste into `.cursor/rules/`), or any AI IDE that reads markdown skill files.
 
-**Verify it works:** ask Claude "How should I diagnose why our CAC went up 30% this quarter?" — a triad-enabled response will build an issue tree, apply 5 Whys, and use "what would you have to believe?" testing. A default response will list 10 possible causes without ranking.
+**Verify it works:** ask Claude *"How should I diagnose why our CAC went up 30% this quarter?"* — a correctly-installed response will build an issue tree, apply 5 Whys, and use "what would you have to believe?" testing. A default (uninstalled) response will list 10 possible causes without ranking.
 
 Full install guide (including persistent memory + agent wiring): [`INSTALL.md`](./INSTALL.md).
 
@@ -141,24 +141,6 @@ Full install guide (including persistent memory + agent wiring): [`INSTALL.md`](
 - Ex-consultants who recognize the framework and want it codified for AI
 - Product, growth, sales, and ops teams that ask AI for analysis
 - AI builders tired of their agents listing causes without ranking them
-
----
-
-## Want more?
-
-This repo is the **analytical core** — how we **think**. It's the most broadly useful single skill.
-
-If you want the full operating system — analytical rigor + execution discipline + operating excellence — see the companion repo:
-
-**→ [github.com/chefjefff/mckinsey-mochary](https://github.com/chefjefff/mckinsey-mochary)**
-
-That one adds:
-- `/work-plan` — Step 4 of the 7-step method, extracted as standalone for quick scoping and sprint planning
-- `/mochary-method` — Matt Mochary's operating system (Top Goal, DRI, RAPID, feedback, emotional regulation)
-
-Together with `/problem-solving`, they form a complete triad: **Think / Plan / Operate**.
-
-Start here. Graduate there when you're ready.
 
 ---
 

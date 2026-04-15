@@ -174,28 +174,55 @@ LOW   |              |  (big + immovable)
 
 A good workplan prevents the trap of "boiling the ocean" with unfocused analysis. It saves enormous time.
 
-**👉 For the full workplanning method, templates, knock-out analysis logic, "dummy the chart" discipline, chunky-plan + lean-Gantt structure, SCR one-day answers, anti-patterns, and the pre-launch checklist, use the dedicated `/work-plan` skill.**
+### The 5 core workplanning rules
 
-### Quick reference (full detail in `/work-plan`)
+1. **No analysis without a hypothesis** — never build a model without a question it answers
+2. **Dummy the chart** — sketch the output exhibit before doing the analysis. If you wouldn't want it when you had it, don't run it.
+3. **Knock-out order** — analyses that can eliminate later work go FIRST
+4. **Painfully explicit** — WHO does WHAT using WHAT source by WHAT date + time
+5. **Chunky + Lean** — 2-3 week detailed workplan + lean Gantt for milestones
 
-The 5 core rules:
-1. **No analysis without a hypothesis** -- never build a model without a question it answers
-2. **Dummy the chart** -- sketch the output exhibit before doing the analysis
-3. **Knock-out order** -- analyses that can eliminate later work go FIRST
-4. **Painfully explicit** -- WHO does WHAT using WHAT source by WHAT date
-5. **Chunky + Lean** -- 2-3 week detailed workplan + lean Gantt for milestones
+### The 6-column template
 
-The 6-column template:
+Every line item in a workplan has all six fields:
 
 | Issue | Hypothesis | Analysis | Source | Owner | Output | Due |
 |-------|-----------|----------|--------|-------|--------|-----|
 
-The one-day answer (SCR):
-- **Situation:** state of affairs at the outset
-- **Complication:** what changed, what's the tension
-- **Resolution:** your best current idea of what to do
+- **Issue** — pulled from a branch of the logic tree
+- **Hypothesis** — a strong, falsifiable claim
+- **Analysis** — specific work product (not "research" or "look into")
+- **Source** — where the data lives (HubSpot, interview, online, etc.)
+- **Owner** — one named person (not a team)
+- **Output** — the exhibit/decision/recommendation (dummied in advance)
+- **Due** — specific date AND time (not "by Friday")
+
+### The one-day answer (Situation-Complication-Resolution)
+
+At any point, state your best current understanding in three parts:
+
+- **Situation** — the state of affairs at the outset. The context everyone agrees on.
+- **Complication** — what changed, what's the tension, what creates the problem
+- **Resolution** — your best current idea of what to do about it
 
 Use one-day answers as a strawman to attack, an elevator-test answer, and a guide for remaining analysis.
+
+### Chunky workplan + Lean project plan
+
+- **Chunky workplan** — short (2-3 weeks out), highly specific, frequent revision. The 6-column template above.
+- **Lean project plan** — Gantt chart, fixed milestone dates, covers the full project horizon
+
+Don't write 30-page workplans. They're outdated by day 3.
+
+### Workplan anti-patterns
+
+- ❌ Logistics checklists disguised as plans ("book venue", "send emails")
+- ❌ Goals without hypotheses ("increase sales 20%")
+- ❌ Tasks without a single named owner ("the team will handle")
+- ❌ Due dates without times ("next week", "by Friday")
+- ❌ Outputs that aren't dummied — if you can't sketch the chart, don't run the analysis
+- ❌ Equal weighting — without a knock-out, the critical path is undefined
+- ❌ "Boil the ocean" research before defining the problem
 
 ---
 

@@ -15,7 +15,7 @@ This repo is a focused packaging of one framework — the McKinsey 7-step proble
 - **Expansions beyond the 7 steps.** The whole point of this repo is fidelity to Conn & McLean. Adding an 8th step or a proprietary layer defeats that. Keep the source clean.
 - **Marketing copy.** This is a working tool, not a brand asset.
 - **Dependencies.** The skill is a single markdown file. It stays that way.
-- **Feature creep.** One skill. Not three. If you want more, use [the companion repo](https://github.com/chefjefff/mckinsey-mochary).
+- **Feature creep.** One skill. One book. One framework. Keep the scope tight.
 
 ## How to contribute
 

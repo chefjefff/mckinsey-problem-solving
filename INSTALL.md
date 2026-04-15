@@ -136,7 +136,6 @@ Delete the skill directory. Remove the CLAUDE.md snippet. Delete the memory file
 
 - Read [the case study](./examples/case-study-event-plan.md) showing the 7 steps applied to a real B2B event decision
 - Share [`README.md`](./README.md) with your team or on LinkedIn
-- If you want the full operating triad (Problem-Solving + Work-Plan + Mochary Method), see [github.com/chefjefff/mckinsey-mochary](https://github.com/chefjefff/mckinsey-mochary)
 - Buy the book: [*Bulletproof Problem Solving*](https://www.wiley.com/en-us/Bulletproof+Problem+Solving%3A+The+One+Skill+That+Changes+Everything-p-9781119553021) by Conn & McLean
 
 — Jeffrey
