@@ -1,3 +1,5 @@
+
+
 # 🧭 mckinsey-problem-solving
 
 ## The McKinsey 7-Step Problem Solving Framework — as a Claude Code skill
@@ -116,6 +118,7 @@ Full before/after in [`examples/case-study-event-plan.md`](./examples/case-study
 git clone https://github.com/chefjefff/mckinsey-problem-solving.git
 
 # 2. Install the skill (global, works in every Claude Code session)
+mkdir -p ~/.claude/skills
 cp -r mckinsey-problem-solving/skills/problem-solving ~/.claude/skills/
 
 # Or project-local (just this one repo):
